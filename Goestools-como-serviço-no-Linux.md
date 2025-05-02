@@ -52,7 +52,7 @@ Os procedimentos a seguir sugerem a instalação desses arquivos no diretório /
  cd ~
  git clone https://github.com/jjamancio/goestools_systemd.git
  cd goestools_systemd
- mkdir /home/pi/dados/goesdata
+ mkdir -p /home/pi/dados/goesdata
  sudo mkdir /etc/goestools
  sudo cp *.conf /etc/goestools
 ```
