@@ -10,13 +10,13 @@ A linha de comando a seguir deve funcionar em sistemas Ubuntu, Raspbian e Debian
 
 > 
 
-`sudo apt-get install -y \`
-`build-essential \`
-`cmake \`
-`git-core \`
-`libopencv-dev \`
-`libproj-dev \`
-`zlib1g-dev`
+`sudo apt-get install -y \  
+  build-essential \  
+  cmake \  
+  git-core \  
+  libopencv-dev \  
+  libproj-dev \  
+  zlib1g-dev`
 
 2. Instalação do goestools
 
