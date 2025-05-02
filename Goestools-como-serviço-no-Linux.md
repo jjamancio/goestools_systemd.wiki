@@ -2,6 +2,8 @@
 
 Para instalar o goestools é necessário um sistema Linux.
 
+Se o goestools estiver instalado conforme a documentação oficial (etapas 1 e 2 desta Wiki), você pode seguir diretamente para a etapa 3.
+
 # Etapas
 
 **1. Instalação das dependências do sistema**
