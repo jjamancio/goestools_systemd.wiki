@@ -1,16 +1,50 @@
-Esse README considera que o goestools esteja instalado e funcionando (recebendo imagens).
+Pré-requisito: 
 
-Ao utilizar esse repositório, vocẽ deverá:
+Para instalar o goestools é necessário um sistema Linux.
 
-- Ajustar o arquivo de configuração goesrecv.conf 
-- Alterar o parâmetro "WorkDirectory" no arquivo goesproc.service de acordo com o seu ambiente
+**Etapas**
 
-O arquivo goesrecv.conf está configurado para trabalhar com o dongle RTL-SDR V3.
-Para trabalhar com o airspy, altere todas as entradas no arquivo: 
+1. Instalação das dependências do sistema
 
-- De: rtlsdr
-- Para: airspy
+A linha de comando a seguir deve funcionar em sistemas Ubuntu, Raspbian e Debian.
 
-Se você ainda não instalou os binários do goestools para Linux, considere seguir a documentação oficial no link: 
+`sudo apt-get install -y \
+  build-essential \
+  cmake \
+  git-core \
+  libopencv-dev \
+  libproj-dev \
+  zlib1g-dev`
 
-https://pietern.github.io/goestools/installation.html
+2. Instalação do goestools
+
+`git clone --recursive https://github.com/pietern/goestools
+cd goestools
+mkdir build
+cd build
+cmake .. -DCMAKE_INSTALL_PREFIX=/usr/local
+make
+make install`
+
+Os binários do goestools estão disponíveis em /usr/local/bin .
+
+Referência das etapas 1 e 2 [Doc oficial Goestools](https://pietern.github.io/goestools/installation.html)
+
+3. Arquivos de configurações do Goestools
+
+Para receber as imagens dos satélites Goes, serão utilizados dois arquivos de configuração:
+
+* goesrecv.conf
+* goesproc-goesr.conf
+
+Não há um path obrigatório para manter esses arquivos de configuração.
+Os procedimentos a seguir sugerem a instalação desses arquivos no diretório /etc/goestools .
+
+4. Instalação dos arquivos de configurações
+
+`cd ~ \
+ git clone https://github.com/jjamancio/goestools_systemd.git \
+ cd goestools_systemd \
+ sudo mkdir /etc/goestools \
+ sudo cp *.conf /etc/goestools`
+
