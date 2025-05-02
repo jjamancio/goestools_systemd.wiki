@@ -19,12 +19,12 @@ A linha de comando a seguir deve funcionar em sistemas Ubuntu, Raspbian e Debian
 2. Instalação do goestools
 
 `git clone --recursive https://github.com/pietern/goestools
-cd goestools
-mkdir build
-cd build
-cmake .. -DCMAKE_INSTALL_PREFIX=/usr/local
-make
-make install`
+ cd goestools
+ mkdir build
+ cd build
+ cmake .. -DCMAKE_INSTALL_PREFIX=/usr/local
+ make
+ make install`
 
 Os binários do goestools estão disponíveis em /usr/local/bin .
 
